@@ -1,0 +1,14 @@
+import { Product } from '../types';
+
+export const productData: Product[] = [
+    { id: 1, name: 'Chic Pink Women\'s Top', price: 799, image: 'https://images.meesho.com/images/products/590271592/ukdho_512.avif?width=360', vendor: 'Fashionista Corner', address: 'Assi Ghat, Varanasi', lat: 25.2842, lon: 83.0070, fulfillment: ['fast-delivery', 'pickup'], deliveryTime: 'Within 2 Hours' },
+    { id: 2, name: 'Striped Casual Shirt', price: 1199, image: 'https://images.meesho.com/images/products/496165742/i2ism_512.avif?width=360', vendor: 'Men\'s Wardrobe', address: 'Dashashwamedh Ghat, Varanasi', lat: 25.3079, lon: 83.0112, fulfillment: ['fast-delivery'], deliveryTime: 'Within 3 Hours' },
+    { id: 3, name: 'Elegant Rayon Kurta Set', price: 1499, image: 'https://images.meesho.com/images/products/191005346/mocgn_512.avif?width=360', vendor: 'Ethnic Elegance', address: 'Ramnagar, Varanasi', lat: 25.2846, lon: 83.0287, fulfillment: ['pickup'], deliveryTime: '1-2 Days' },
+    { id: 4, name: 'Printed Cotton Top', price: 649, image: 'https://images.meesho.com/images/products/592741721/wfym9_512.avif?width=360', vendor: 'Daily Fashions', address: 'Pandeypur, Varanasi', lat: 25.3510, lon: 82.9912, fulfillment: [], deliveryTime: '2-3 Days' },
+    { id: 5, name: 'Maroon Flared Dress', price: 1899, image: 'https://images.meesho.com/images/products/437684431/m5ctb_512.avif?width=360', vendor: 'Glamour Attire', address: 'Chowk, Varanasi', lat: 25.3130, lon: 83.0101, fulfillment: ['fast-delivery'], deliveryTime: 'Today' },
+    { id: 6, name: 'Solid Black Formal Shirt', price: 999, image: 'https://images.meesho.com/images/products/489085492/wae60_512.avif?width=360', vendor: 'The Dapper Man', address: 'Nadesar, Varanasi', lat: 25.3340, lon: 82.9940, fulfillment: ['pickup'], deliveryTime: '1-2 Days' },
+    { id: 7, name: 'Royal Blue Silk Saree', price: 2999, image: 'https://images.meesho.com/images/products/441766237/n51qq_512.avif?width=360', vendor: 'Banarasi Weaves', address: 'Lahurabir, Varanasi', lat: 25.3214, lon: 82.9922, fulfillment: ['pickup'], deliveryTime: '1-2 Days' },
+    { id: 8, name: 'White Linen Kurta', price: 1299, image: 'https://images.meesho.com/images/products/472457244/excrq_512.avif?width=360', vendor: 'Traditional Trends', address: 'Kabir Chaura, Varanasi', lat: 25.3201, lon: 83.0035, fulfillment: [], deliveryTime: '2-3 Days' },
+    { id: 9, name: 'Girls Party Wear Frock', price: 899, image: 'https://images.meesho.com/images/products/521590904/1qc14_512.avif?width=360', vendor: 'Little Stars', address: 'Birdopur, Varanasi', lat: 25.2950, lon: 82.9811, fulfillment: ['fast-delivery', 'pickup'], deliveryTime: 'Within 2 Hours' },
+    { id: 10, name: 'Vibrant Georgette Saree', price: 2499, image: 'https://images.meesho.com/images/products/170011263/tj92c_512.avif?width=360', vendor: 'Saree Sangam', address: 'Durgakund, Varanasi', lat: 25.2891, lon: 82.9989, fulfillment: ['fast-delivery'], deliveryTime: 'Today' },
+];
